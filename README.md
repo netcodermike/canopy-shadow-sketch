@@ -12,7 +12,9 @@ Run the following command in this repository and open [localhost:8000](http://lo
 
     python -m http.server 8000
 
-Use compass degrees clockwise from north. The model assumes flat ground, a horizontal rectangular canopy aligned east–west, and parallel sun rays. The diagram zooms automatically to fit the canopy and shadow.
+Use compass degrees clockwise from north. The model assumes flat ground, a horizontal rectangular canopy with adjustable orientation, and parallel sun rays. The diagram zooms automatically to fit the canopy and shadow.
+
+Use Canopy rotation to turn the rectangle clockwise from its default east–west orientation. The sun controls move the shadow independently.
 
 ## Verify
 
